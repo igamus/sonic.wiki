@@ -62,6 +62,7 @@
     * If unsuccessful, I see validation errors in my form with my entered data still loaded
 
 ### Deleting Servers
+
 * As a logged-in owner of a server, I can delete my server
     * Before deleting, I would like a modal asking me to confirm, forcing me to type in the server name to verify
     * If confirmed, my server is deleted, and I am redirected to my main splash page (`/channels/@me`) where my server no longer exists on my sidebar or list of servers
@@ -70,5 +71,22 @@
 ## Channels
 
 ## Messages
+
+### Creating Messages
+
+* As a logged-in user, I can send messages on channels I have joined
+* My messages appear immediately on other pages after I send them without other users needing to refresh
+
+### Reading Messages
+
+* As a logged-in user, I can read messages on channels I have joined
+* New messages from other users appear immediately without refreshing the page
+
+### Deleting Messages
+
+* As a logged-in user, I can delete messages I have sent
+    * When I choose to delete a message, a modal prompts me, asking me if I am sure
+    * If I confirm, the message deletes
+    * If I cancel, the modal disappears and my message remains
 
 ## Reactions
