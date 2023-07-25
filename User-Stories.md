@@ -72,14 +72,14 @@
 
 ### Create Channels
 * As a logged in owner of a server, I see an add channel button on the channel list.
-    * Clicking the button opens a modal for channel name, submit, and cancel.
+  * Clicking the button opens a modal for channel name, submit, and cancel.
 		
 ### View Channels
 * As a logged in user, I want to be able to view a list of the channels I have access to on my currently selected server.
 
 ### Update Channels
 * As a logged in owner of a server, I see a settings icon when hovering a channel of a server I own.
-	* Clicking the settings icon opens a modal to change the name of the channel or delete it.
+  * Clicking the settings icon opens a modal to change the name of the channel or delete it.
 
 ### Delete Channels
 * Clicking the Delete button in a channel settings brings up a confirm dialog.
