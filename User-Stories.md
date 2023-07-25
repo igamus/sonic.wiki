@@ -90,3 +90,24 @@
     * If I cancel, the modal disappears and my message remains
 
 ## Reactions
+
+### View Reactions
+* As a logged-in user, I can view reactions on a message.
+ *While viewing a message in a channel 
+    * I can see the list of reactions, each displaying the emoji and the count of users who have reacted with that emoji.
+    * Reactions are displayed in a visually clear and distinguishable way, making it easy to identify which emojis were used as reactions.
+
+### Create Reactions
+*As a logged-in user, I can create reactions to messages.
+ * While viewing a message in a channel
+    * I can click on the "Add Reaction" button located near the message.
+    * Upon clicking, a modal or popover with a selection of emojis is shown to me.
+    * I can pick an emoji from the list, and upon selection, my reaction is added to the message, increasing the reaction count.
+    * If another user has already reacted with an emoji, selecting the same emoji again will increase the count of that specific reaction on the message.
+### Deleting Reactions
+
+* As a logged-in user, I can delete my reactions to messages.
+ * While viewing a message in a channel:
+     * If I have reacted to the message with one or more emojis, I can click on the "Remove Reaction" option for each reaction.
+     * Upon removal, the reaction count for that specific emoji on the message decreases by one.
+     * If I remove all my reactions for a specific message, the reaction section might disappear from the message display.
