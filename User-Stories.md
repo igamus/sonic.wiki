@@ -67,8 +67,23 @@
     * Before deleting, I would like a modal asking me to confirm, forcing me to type in the server name to verify
     * If confirmed, my server is deleted, and I am redirected to my main splash page (`/channels/@me`) where my server no longer exists on my sidebar or list of servers
     * If cancelled, the modal disappears, and my server is safe
- 
+
 ## Channels
+
+### Create Channels
+	* As a logged in owner of a server, I see an add channel button on the channel list.
+		* Clicking the button opens a modal for channel name, submit, and cancel.
+		
+### View Channels
+	* As a logged in user, I want to be able to view a list of the channels I have access to on my currently selected server.
+
+### Update Channels
+	* As a logged in owner of a server, I see a settings icon when hovering a channel of a server I own.
+	* Clicking the settings icon opens a modal to change the name of the channel or delete it.
+
+### Delete Channels
+	* Clicking the Delete button in a channel settings brings up a confirm dialog.
+		* Confirming the deletion removes the channel and returns to the general channel on that server.
 
 ## Messages
 
@@ -93,19 +108,19 @@
 
 ### View Reactions
 * As a logged-in user, I can view reactions on a message.
- *While viewing a message in a channel 
+ * While viewing a message in a channel 
     * I can see the list of reactions, each displaying the emoji and the count of users who have reacted with that emoji.
     * Reactions are displayed in a visually clear and distinguishable way, making it easy to identify which emojis were used as reactions.
 
 ### Create Reactions
-*As a logged-in user, I can create reactions to messages.
+* As a logged-in user, I can create reactions to messages.
  * While viewing a message in a channel
     * I can click on the "Add Reaction" button located near the message.
     * Upon clicking, a modal or popover with a selection of emojis is shown to me.
     * I can pick an emoji from the list, and upon selection, my reaction is added to the message, increasing the reaction count.
     * If another user has already reacted with an emoji, selecting the same emoji again will increase the count of that specific reaction on the message.
-### Deleting Reactions
 
+### Deleting Reactions
 * As a logged-in user, I can delete my reactions to messages.
  * While viewing a message in a channel:
      * If I have reacted to the message with one or more emojis, I can click on the "Remove Reaction" option for each reaction.
