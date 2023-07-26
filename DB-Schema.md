@@ -1,1 +1,1 @@
-![sonic_db_diagram](https://github.com/igamus/sonic/assets/80405823/697dade1-fb67-42a7-876c-0cb89c9e83f7)
+![sonic_db_diagram_updated](https://github.com/igamus/sonic/assets/80405823/12e692ac-8fed-4377-8ec2-5de9983aa113)
