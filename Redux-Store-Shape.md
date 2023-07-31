@@ -7,15 +7,7 @@ store = {
   },
   server: {
     allServers: {
-      owned: {
-        [serverId]: {
-          serverData
-        }
-      },
-      joined: {
-        [serverId]: {
-          serverData
-        }
+        serverData, // for a user, servers they have joined (owned servers being a subset of joined servers
       },
     },
     singleServer: {
