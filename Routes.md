@@ -1,5 +1,6 @@
-| Request | Purpose | Return Value |
-|----------|----------|----------|
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
-| Row 3, Col 1 | Row 3, Col 2 | Row 3, Col 3 |
+| Request              | Purpose                                                                                                      | Return Value                                               |
+|----------------------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| GET /api/auth        | This fetch is sent upon initial app load and on subsequent refreshes. It returns an object representing the current user if a user is logged in. | `{"email": "string","id": INT,"profilePic": "string","username": "string" }` |
+| POST /api/auth/login | The fetch attempts to login a user with the provided credentials. It returns an object representing the current user, if validation succeeds.                 | `{"email": "string","id": INT,"profilePic": "string","username": "string" }`                                            |
+| GET /api/auth/logout     | This fetch attempts to logout a user if a user is logged in                                                                                       | { 'message' : "User logged out" }                                             |
+| POST /api/auth/signup| Creates a new user and logs them in.                                                                       | Returns the newly registered user as a JSON object upon successful signup; otherwise, returns validation errors as JSON. |
